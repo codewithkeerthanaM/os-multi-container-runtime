@@ -1,0 +1,4 @@
+Container alpha output captured successfully
+Memory hog execution logs...
+Producer thread writing logs
+Consumer thread flushing buffer
